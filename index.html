@@ -1,0 +1,670 @@
+> Dad:
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>????? ????? ???? ???!</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Vazirmatn', sans-serif;
+        }
+        
+        body {
+            background-color: #f8f8f8;
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* ???? ??? - ??? */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: #222;
+        }
+        
+        .dynamic-text {
+            font-size: 4.5rem;
+            height: 100px;
+            overflow: hidden;
+            margin: 30px 0;
+        }
+        
+        .dynamic-text span {
+            display: block;
+            animation: textAnimation 8s infinite;
+        }
+        
+        @keyframes textAnimation {
+            0% { 
+                transform: translateY(0);
+                font-weight: 900;
+                font-style: normal;
+            }
+            25% { 
+                transform: translateY(-100px);
+                font-weight: 100;
+                font-style: normal;
+            }
+            50% { 
+                transform: translateY(-200px);
+                font-weight: 400;
+                font-style: italic;
+            }
+            75% { 
+                transform: translateY(-300px);
+                font-weight: 700;
+                font-style: oblique;
+            }
+            100% { 
+                transform: translateY(0);
+                font-weight: 900;
+                font-style: normal;
+            }
+        }
+        
+        .countdown-hero {
+            margin-top: 40px;
+            font-size: 1.5rem;
+            color: #555;
+        }
+        
+        .countdown-numbers {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .countdown-item {
+            background: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            min-width: 100px;
+        }
+        
+        .countdown-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #000;
+        }
+        
+        .countdown-label {
+            font-size: 1rem;
+            color: #666;
+            margin-top: 5px;
+        }
+        
+        /* ??????? ????? */
+        section {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #222;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 3px;
+            background: #000;
+            margin: 15px auto;
+        }
+        
+        /* ??? ?????? */
+        .wishes {
+
+> Dad:
+background: white;
+        }
+        
+        .wishes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .wish-card {
+            background: #f9f9f9;
+            border-radius: 15px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #eee;
+        }
+        
+        .wish-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        
+        .wish-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .wish-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #222;
+        }
+        
+        /* ??? ????? */
+        .gallery {
+            background: #f8f8f8;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .gallery-item {
+            height: 250px;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .gallery-item i {
+            font-size: 3rem;
+            color: #ddd;
+        }
+        
+        /* ??? ???? */
+        .message {
+            background: white;
+        }
+        
+        .message-box {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #f9f9f9;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        
+        .message-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #444;
+            text-align: justify;
+        }
+        
+        .signature {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #000;
+            margin-top: 30px;
+            text-align: left;
+        }
+        
+        /* ??? ?????? */
+        .memories {
+            background: #f8f8f8;
+        }
+        
+        .timeline {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+        
+        .timeline:before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #ddd;
+            transform: translateX(-50%);
+        }
+        
+        .timeline-item {
+            margin-bottom: 50px;
+            position: relative;
+            width: 45%;
+        }
+        
+        .timeline-item:nth-child(odd) {
+            margin-right: 55%;
+        }
+        
+        .timeline-item:nth-child(even) {
+            margin-left: 55%;
+        }
+        
+        .timeline-content {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .timeline-year {
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        
+        /* ??? ?????? */
+        .friends {
+            background: white;
+        }
+        
+        .friends-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+        
+        .friend-card {
+
+> Dad:
+text-align: center;
+            padding: 30px 20px;
+            background: #f9f9f9;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+        
+        .friend-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .friend-avatar {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background: #ddd;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: #999;
+        }
+        
+        /* ??? ???? */
+        .contact {
+            background: #f8f8f8;
+            text-align: center;
+        }
+        
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .social-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+            transition: background 0.3s, transform 0.3s;
+        }
+        
+        .social-icon:hover {
+            background: #555;
+            transform: translateY(-5px);
+        }
+        
+        /* ???? */
+        footer {
+            background: #111;
+            color: white;
+            padding: 50px 0 30px;
+            text-align: center;
+        }
+        
+        .footer-text {
+            color: #ccc;
+            margin-top: 20px;
+        }
+        
+        /* ???? ?????? */
+        .scroll-down {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+            40% { transform: translateX(-50%) translateY(-10px); }
+            60% { transform: translateX(-50%) translateY(-5px); }
+        }
+        
+        /* ???????? */
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 2.5rem; }
+            .dynamic-text { font-size: 3rem; height: 80px; }
+            .dynamic-text span { animation-duration: 6s; }
+            .countdown-item { min-width: 70px; padding: 10px 15px; }
+            .countdown-value { font-size: 2rem; }
+            .timeline:before { left: 30px; }
+            .timeline-item { width: 100%; margin-left: 0 !important; margin-right: 0 !important; padding-left: 50px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- ???? ??? -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>????? ?????</h1>
+            <div class="dynamic-text">
+                <span style="font-weight: 900;">???? ???</span>
+                <span style="font-weight: 100;">???? ???</span>
+                <span style="font-weight: 400; font-style: italic;">???? ???</span>
+                <span style="font-weight: 700; font-style: oblique;">???? ???</span>
+            </div>
+            <div class="countdown-hero">
+                <p>?? ???? ???? (? ?? ????) ???? ?????:</p>
+                <div class="countdown-numbers">
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="days-hero">0</div>
+                        <div class="countdown-label">???</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="hours-hero">0</div>
+                        <div class="countdown-label">????</div>
+                    </div>
+                    <div class="countdown-item">
+
+> Dad:
+<div class="countdown-value" id="minutes-hero">0</div>
+                        <div class="countdown-label">?????</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="seconds-hero">0</div>
+                        <div class="countdown-label">?????</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <i class="fas fa-chevron-down" style="font-size: 2rem; color: #333;"></i>
+        </div>
+    </section>
+
+    <!-- ??? ?????? -->
+    <section class="wishes" id="wishes">
+        <div class="container">
+            <h2 class="section-title">??????? ??? ???? ??</h2>
+            <div class="wishes-grid">
+                <div class="wish-card">
+                    <div class="wish-icon"><i class="fas fa-heart"></i></div>
+                    <h3 class="wish-title">?????? ? ???????</h3>
+                    <p>????? ?????? ???? ? ????? ?????? ???? ?? ???? ?? ??? ??? ???? ????????</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon"><i class="fas fa-laugh-beam"></i></div>
+                    <h3 class="wish-title">???? ? ???????</h3>
+                    <p>???????? ?? ???? ?? ?? ?????? ???? ? ????? ????? ????</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon"><i class="fas fa-star"></i></div>
+                    <h3 class="wish-title">?????? ? ??????</h3>
+                    <p>????? ?????? ?? ???? ????????? ????? ? ????? ?? ???? ????????</p>
+                </div>
+                <div class="wish-card">
+                    <div class="wish-icon"><i class="fas fa-gem"></i></div>
+                    <h3 class="wish-title">??? ? ????</h3>
+                    <p>????? ?? ????? ?????? ??? ? ???? ??????? ????</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ??? ????? -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">????? ??????</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><i class="fas fa-birthday-cake"></i></div>
+                <div class="gallery-item"><i class="fas fa-gift"></i></div>
+                <div class="gallery-item"><i class="fas fa-music"></i></div>
+                <div class="gallery-item"><i class="fas fa-camera"></i></div>
+                <div class="gallery-item"><i class="fas fa-heart"></i></div>
+                <div class="gallery-item"><i class="fas fa-star"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ??? ???? -->
+    <section class="message" id="message">
+        <div class="container">
+            <h2 class="section-title">???? ???? ????</h2>
+            <div class="message-box">
+                <p class="message-text">
+                    ????? ?????
+                    <br><br>
+                    ?? ??? ??? ???? ???????? ???????????? ??????? ?? ?? ?? ????? ???. ????? ?? ?? ????? ???!
+                    <br><br>
+                    ???????? ??? ??? ???? ????????? ?? ?? ??????? ????? ?????? ? ????? ?? ??? ?????? ????. ???? ?????? ?? ???? ?? ?? ???????? ?? ??? ?????? ? ?? ???? ????? ????? ?????? ? ????? ????.
+                    <br><br>
+                    ?? ????? ??????? ???? ? ?????? ????????? ?? ?????. ???????? ??? ??? ????? ?????? ??? ?????? ?? ???????? ???? ? ?? ???? ???? ?? ?????.
+                    <br><br>
+                    ????? ??? ? ????? ???? ???? ??!
+                </p>
+                <p class="signature">?? ????? ??????? ? ???????</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ??? ?????? -->
+    <section class="memories" id="memories">
+
+> Dad:
+<div class="container">
+            <h2 class="section-title">?????? ????</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">????</div>
+                        <p>??? ?? ?? ?????? ? ?????? ??????</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">????</div>
+                        <p>??? ?? ???? ? ?????? ?? ??? ?????? ?? ???????</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">????</div>
+                        <p>???? ?? ??????? ? ??? ???? ????</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">????</div>
+                        <p>??? ???? ?????? ????? ?? ?????? ?????</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ??? ?????? -->
+    <section class="friends" id="friends">
+        <div class="container">
+            <h2 class="section-title">?????? ?????</h2>
+            <div class="friends-grid">
+                <div class="friend-card">
+                    <div class="friend-avatar"><i class="fas fa-user"></i></div>
+                    <h3>????</h3>
+                    <p>???? ????? ?????</p>
+                </div>
+                <div class="friend-card">
+                    <div class="friend-avatar"><i class="fas fa-user"></i></div>
+                    <h3>???</h3>
+                    <p>??????? ???????</p>
+                </div>
+                <div class="friend-card">
+                    <div class="friend-avatar"><i class="fas fa-user"></i></div>
+                    <h3>??????</h3>
+                    <p>???? ????????</p>
+                </div>
+                <div class="friend-card">
+                    <div class="friend-avatar"><i class="fas fa-user"></i></div>
+                    <h3>????</h3>
+                    <p>?? ???? ?????</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ??? ???? -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">?????? ?? ??</h2>
+            <p>???? ????? ???? ? ????? ???? ?? ???? ????????? ?? ???? ??????? ??? ?? ?????? ?????</p>
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-telegram"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ???? -->
+    <footer>
+        <div class="container">
+            <h2>????? ????? ???? ???!</h2>
+            <p class="footer-text">??? ?????? ?? ?????? ???? ? ?? ???? ?? ????? ??? ???</p>
+            <p class="footer-text">???????? ?? ?? ??? ???? ????</p>
+        </div>
+    </footer>
+
+    <script>
+        // ????? ???? ???? - ? ?? ????
+        const birthdayDate = new Date(2024, 11, 26); // ? ?? ????
+        
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = birthdayDate - now;
+            
+            if (distance < 0) {
+                // ??? ???? ????? ????
+                document.querySelector('.countdown-hero p').textContent = '???? ???? ??? ????? ???!';
+
+> Dad:
+document.getElementById('days-hero').textContent = '0';
+                document.getElementById('hours-hero').textContent = '0';
+                document.getElementById('minutes-hero').textContent = '0';
+                document.getElementById('seconds-hero').textContent = '0';
+                return;
+            }
+            
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            document.getElementById('days-hero').textContent = days;
+            document.getElementById('hours-hero').textContent = hours;
+            document.getElementById('minutes-hero').textContent = minutes;
+            document.getElementById('seconds-hero').textContent = seconds;
+        }
+        
+        // ?? ???????? ?? ?????
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+        
+        // ?????? ???
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // ?????? ?? ???? ??? ????
+        document.querySelector('.scroll-down').addEventListener('click', function() {
+            document.querySelector('#wishes').scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+        
+        // ???? ?????? ???? ????????
+        const observerOptions = {
+            threshold: 0.1
+        };
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // ????? ???? ?? ????????
+        document.querySelectorAll('.wish-card, .gallery-item, .timeline-item, .friend-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.5s, transform 0.5s';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
